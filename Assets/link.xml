@@ -1,0 +1,14 @@
+<!--
+  Tells Unity's build stripping to keep these engine classes.
+  GameObject.CreatePrimitive() adds a collider to each shape at runtime, but no scene or
+  asset uses colliders, so Web builds strip them and show
+  "Can't add component because class 'SphereCollider' doesn't exist!".
+-->
+<linker>
+  <assembly fullname="UnityEngine.PhysicsModule">
+    <type fullname="UnityEngine.SphereCollider" preserve="all"/>
+    <type fullname="UnityEngine.BoxCollider" preserve="all"/>
+    <type fullname="UnityEngine.CapsuleCollider" preserve="all"/>
+    <type fullname="UnityEngine.MeshCollider" preserve="all"/>
+  </assembly>
+</linker>
