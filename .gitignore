@@ -1,0 +1,18 @@
+# Made by Unity, rebuilt automatically
+/Library/
+/Temp/
+/Obj/
+/Logs/
+/UserSettings/
+/Data/
+
+# Builds, made with File > Build
+/Build/
+/Builds/
+
+# Made by the code editor
+/.vscode/
+/.vs/
+*.csproj
+*.sln
+*.slnx
